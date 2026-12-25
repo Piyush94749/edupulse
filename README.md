@@ -9,7 +9,7 @@ Created by Class 11 Science students of **Model Secondary School, Janakpurdham, 
 1. Piyush Jha
 2. Himanshu Yadav
 3. Rishant Jha
-4. Dhiraj Mahoto
+
 
 ---
 
