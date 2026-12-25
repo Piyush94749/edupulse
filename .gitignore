@@ -2,6 +2,10 @@ _e2e.html
 _phone.html
 _shots/
 node_modules/
+.next/
+*.env
+.env.local
+!.env.example
 *.zip
 .DS_Store
 Thumbs.db
